@@ -1,0 +1,702 @@
+[
+    {
+        "ranking": "1",
+        "title": "Balboa",
+        "artist": "Cindy le Cœur",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/9d/db/749ddb39-4679-ee3f-d141-d4b86ac83c95/199806336878.jpg/80x80bb.webp",
+        "appleID": "balboa/1851020679"
+    },
+    {
+        "ranking": "2",
+        "title": "Life Is Real",
+        "artist": "Dj Johnny By",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/f1/96/4bf196fc-a04b-69d0-e398-5d773670e4cb/4751690.jpg/80x80bb.webp",
+        "appleID": "life-is-real/6832957173"
+    },
+    {
+        "ranking": "3",
+        "title": "I Love You",
+        "artist": "Snoh Aalegra",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/80x80bb.webp",
+        "appleID": "i-love-you/6819862098"
+    },
+    {
+        "ranking": "4",
+        "title": "Karma",
+        "artist": "Snoh Aalegra",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/2f/dd/272fddf6-6d1e-28d6-f098-ca92d2cd9937/193436488389_Karma.jpg/80x80bb.webp",
+        "appleID": "karma/6815342597"
+    },
+    {
+        "ranking": "5",
+        "title": "Maçã (feat. Claudio Ismael)",
+        "artist": "DJ D'Machine",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/91/ee/ad91eeeb-ca29-1d90-3f92-245f004f41c5/888831993216.jpg/80x80bb.webp",
+        "appleID": "ma%C3%A7%C3%A3-feat-claudio-ismael/930275003"
+    },
+    {
+        "ranking": "6",
+        "title": "Darkside (feat. Au/Ra & Tomine Harket)",
+        "artist": "Alan Walker",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f3/14/2e/f3142ebf-9226-c977-188f-a4a789d4279f/886447219355.jpg/80x80bb.webp",
+        "appleID": "darkside-feat-au-ra-tomine-harket/1414300769"
+    },
+    {
+        "ranking": "7",
+        "title": "Changer les choses (feat. Joé Dwèt Filé)",
+        "artist": "Emma'a",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/1c/76/291c762c-7716-83ad-99cb-887d1513b464/196872593426.jpg/80x80bb.webp",
+        "appleID": "changer-les-choses-feat-jo%C3%A9-dw%C3%A8t-fil%C3%A9/1778723272"
+    },
+    {
+        "ranking": "8",
+        "title": "Timeless",
+        "artist": "Snoh Aalegra",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/80x80bb.webp",
+        "appleID": "timeless/6819862109"
+    },
+    {
+        "ranking": "9",
+        "title": "Quem É Ele?",
+        "artist": "Adasha",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/e5/17/70e517a3-e04a-b70f-30ce-f0c9bbd8901a/823375612186_Cover.jpg/80x80bb.webp",
+        "appleID": "quem-%C3%A9-ele/6836811216"
+    },
+    {
+        "ranking": "10",
+        "title": "smiling on socials",
+        "artist": "sammy rash",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/0a/08/720a0862-6473-da99-af89-302b3950933b/artwork.jpg/80x80bb.webp",
+        "appleID": "smiling-on-socials/6799626540"
+    },
+    {
+        "ranking": "11",
+        "title": "Regolo Kuta Ruido",
+        "artist": "Rui Sangara",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/8b/6f/ec/8b6fec04-9e75-54a4-b0f3-45cd088e7ece/888831268260.jpg/80x80bb.webp",
+        "appleID": "regolo-kuta-ruido/907791416"
+    },
+    {
+        "ranking": "12",
+        "title": "Crime passionnel",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "crime-passionnel/6778005244"
+    },
+    {
+        "ranking": "13",
+        "title": "Den’s Love",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "dens-love/6778005249"
+    },
+    {
+        "ranking": "14",
+        "title": "Repair",
+        "artist": "Snoh Aalegra",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/80x80bb.webp",
+        "appleID": "repair/6819862105"
+    },
+    {
+        "ranking": "15",
+        "title": "Palabre",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "palabre/6778005251"
+    },
+    {
+        "ranking": "16",
+        "title": "Résurrection",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "r%C3%A9surrection/6778005256"
+    },
+    {
+        "ranking": "17",
+        "title": "Fidélité",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "fid%C3%A9lit%C3%A9/6778005253"
+    },
+    {
+        "ranking": "18",
+        "title": "Cadence",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "cadence/6778005254"
+    },
+    {
+        "ranking": "19",
+        "title": "Je n’aime que toi",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "je-naime-que-toi/6778005416"
+    },
+    {
+        "ranking": "20",
+        "title": "Raison de vivre",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "raison-de-vivre/6778005265"
+    },
+    {
+        "ranking": "21",
+        "title": "Delirium",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "delirium/6778005260"
+    },
+    {
+        "ranking": "22",
+        "title": "Complices",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "complices/6778005261"
+    },
+    {
+        "ranking": "23",
+        "title": "Ley Dy Byda",
+        "artist": "Justino Delgado",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/d5/40/16/d54016a8-e3d3-15ae-f4d5-3da8c6a204cc/mzm.wicmqiwu.jpg/80x80bb.webp",
+        "appleID": "ley-dy-byda/1054707844"
+    },
+    {
+        "ranking": "24",
+        "title": "Táta - Tatáta (Tavares)",
+        "artist": "Justino Delgado",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/d5/40/16/d54016a8-e3d3-15ae-f4d5-3da8c6a204cc/mzm.wicmqiwu.jpg/80x80bb.webp",
+        "appleID": "t%C3%A1ta-tat%C3%A1ta-tavares/1054707846"
+    },
+    {
+        "ranking": "25",
+        "title": "E VEZ",
+        "artist": "MAKZINN",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/56/d1/5c56d1d2-449a-8e97-14ea-14fb98f392b5/artwork.jpg/80x80bb.webp",
+        "appleID": "e-vez/6769304227"
+    },
+    {
+        "ranking": "26",
+        "title": "Tinta Di Deus",
+        "artist": "Rui Sangara",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/db/c5/62/dbc56272-2dec-951e-cc03-ce7864aea6d9/888831946328.jpg/80x80bb.webp",
+        "appleID": "tinta-di-deus/925725806"
+    },
+    {
+        "ranking": "27",
+        "title": "Câmera Lenta (feat. As one)",
+        "artist": "Klash",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/ca/75/eaca75b3-fdb7-f2b2-5d4e-d11c97ae8ae5/198500574463.jpg/80x80bb.webp",
+        "appleID": "c%C3%A2mera-lenta-feat-as-one/1738821576"
+    },
+    {
+        "ranking": "28",
+        "title": "Markas do Tempo",
+        "artist": "Justino Delgado",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/d5/40/16/d54016a8-e3d3-15ae-f4d5-3da8c6a204cc/mzm.wicmqiwu.jpg/80x80bb.webp",
+        "appleID": "markas-do-tempo/1054707847"
+    },
+    {
+        "ranking": "29",
+        "title": "Dicizom I Di Céu",
+        "artist": "Justino Delgado",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/d5/40/16/d54016a8-e3d3-15ae-f4d5-3da8c6a204cc/mzm.wicmqiwu.jpg/80x80bb.webp",
+        "appleID": "dicizom-i-di-c%C3%A9u/1054708254"
+    },
+    {
+        "ranking": "30",
+        "title": "Letting You Walk Away",
+        "artist": "MadeByDK",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/4d/f4/424df4d3-755f-c61b-c6d4-493fe1e20def/708208955404_cover.jpg/80x80bb.webp",
+        "appleID": "letting-you-walk-away/6817801650"
+    },
+    {
+        "ranking": "31",
+        "title": "Traição",
+        "artist": "Dynamo",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/91/f0/57/91f057cb-155c-d032-68f1-3a34741ff535/8445162121712.jpg/80x80bb.webp",
+        "appleID": "trai%C3%A7%C3%A3o/1515914196"
+    },
+    {
+        "ranking": "32",
+        "title": "Vampiro (feat. Loony Johnson)",
+        "artist": "2much",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/91/ee/ad91eeeb-ca29-1d90-3f92-245f004f41c5/888831993216.jpg/80x80bb.webp",
+        "appleID": "vampiro-feat-loony-johnson/930274991"
+    },
+    {
+        "ranking": "33",
+        "title": "Desbloquear (feat. G-Amado)",
+        "artist": "Ivan",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/91/ee/ad91eeeb-ca29-1d90-3f92-245f004f41c5/888831993216.jpg/80x80bb.webp",
+        "appleID": "desbloquear-feat-g-amado/930274997"
+    },
+    {
+        "ranking": "34",
+        "title": "Just Friends",
+        "artist": "Snoh Aalegra",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/80x80bb.webp",
+        "appleID": "just-friends/6819862106"
+    },
+    {
+        "ranking": "35",
+        "title": "8/80",
+        "artist": "Yasmine",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/cb/f0/c7cbf032-9030-a1d2-aac0-4ced87881f8d/26UMGIM18068.rgb.jpg/80x80bb.webp",
+        "appleID": "8-80/1879498628"
+    },
+    {
+        "ranking": "36",
+        "title": "Você Me Kuia",
+        "artist": "Jay Oliver",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/41/26/ea/4126ea38-002b-f20c-d6a3-18556fa2913b/889176976148.jpg/80x80bb.webp",
+        "appleID": "voc%C3%AA-me-kuia/992114324"
+    },
+    {
+        "ranking": "37",
+        "title": "Desilusão (feat. Marcio Self & DJ Barata)",
+        "artist": "Dj Pausas",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/91/ee/ad91eeeb-ca29-1d90-3f92-245f004f41c5/888831993216.jpg/80x80bb.webp",
+        "appleID": "desilus%C3%A3o-feat-marcio-self-dj-barata/930275000"
+    },
+    {
+        "ranking": "38",
+        "title": "Tá Me Doer (feat. Dji Tafinha)",
+        "artist": "Edmilson Laguetta",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/91/ee/ad91eeeb-ca29-1d90-3f92-245f004f41c5/888831993216.jpg/80x80bb.webp",
+        "appleID": "t%C3%A1-me-doer-feat-dji-tafinha/930275037"
+    },
+    {
+        "ranking": "39",
+        "title": "Ai Ai",
+        "artist": "Sophie Silva",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/91/ee/ad91eeeb-ca29-1d90-3f92-245f004f41c5/888831993216.jpg/80x80bb.webp",
+        "appleID": "ai-ai/930275017"
+    },
+    {
+        "ranking": "40",
+        "title": "Não Provoca",
+        "artist": "Os Intocáveis",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/91/ee/ad91eeeb-ca29-1d90-3f92-245f004f41c5/888831993216.jpg/80x80bb.webp",
+        "appleID": "n%C3%A3o-provoca/930275008"
+    },
+    {
+        "ranking": "41",
+        "title": "Warmest Shade Of Blue",
+        "artist": "Snoh Aalegra",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/80x80bb.webp",
+        "appleID": "warmest-shade-of-blue/6819862107"
+    },
+    {
+        "ranking": "42",
+        "title": "This That",
+        "artist": "Snoh Aalegra",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/80x80bb.webp",
+        "appleID": "this-that/6819862104"
+    },
+    {
+        "ranking": "43",
+        "title": "Danger",
+        "artist": "Snoh Aalegra",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/80x80bb.webp",
+        "appleID": "danger/6819862103"
+    },
+    {
+        "ranking": "44",
+        "title": "Run Free",
+        "artist": "Snoh Aalegra",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/80x80bb.webp",
+        "appleID": "run-free/6819862097"
+    },
+    {
+        "ranking": "45",
+        "title": "Atchéras",
+        "artist": "Justino Delgado",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/d5/40/16/d54016a8-e3d3-15ae-f4d5-3da8c6a204cc/mzm.wicmqiwu.jpg/80x80bb.webp",
+        "appleID": "atch%C3%A9ras/1054707849"
+    },
+    {
+        "ranking": "46",
+        "title": "Bonheur parfait",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "bonheur-parfait/6778005421"
+    },
+    {
+        "ranking": "47",
+        "title": "Figure de style",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "figure-de-style/6778005263"
+    },
+    {
+        "ranking": "48",
+        "title": "Mistura de 30 Etnias de Guiné",
+        "artist": "UAINE",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/85/44/c385449a-8b71-c51b-6ff1-a779dff19ca5/5063778733605_cover.jpg/80x80bb.webp",
+        "appleID": "mistura-de-30-etnias-de-guin%C3%A9/1832997675"
+    },
+    {
+        "ranking": "49",
+        "title": "Isaltino",
+        "artist": "Plutónio",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/6f/c1/b46fc15a-c3c0-943d-543d-22ec80b34b1a/196874839553.jpg/80x80bb.webp",
+        "appleID": "isaltino/6817469691"
+    },
+    {
+        "ranking": "50",
+        "title": "Nha Fadiga",
+        "artist": "Justino Delgado",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/d5/40/16/d54016a8-e3d3-15ae-f4d5-3da8c6a204cc/mzm.wicmqiwu.jpg/80x80bb.webp",
+        "appleID": "nha-fadiga/1054708259"
+    },
+    {
+        "ranking": "51",
+        "title": "Mayday",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ce/1b/91/ce1b917e-ca4a-b8bc-d56d-9bdcb4db0d21/5054197450891.jpg/80x80bb.webp",
+        "appleID": "mayday/1657242255"
+    },
+    {
+        "ranking": "52",
+        "title": "De La Renta",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ce/1b/91/ce1b917e-ca4a-b8bc-d56d-9bdcb4db0d21/5054197450891.jpg/80x80bb.webp",
+        "appleID": "de-la-renta/1657242694"
+    },
+    {
+        "ranking": "53",
+        "title": "Mascoti di Uro",
+        "artist": "Rui Sangara",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/87/4b/b9/874bb941-28e0-7599-fcb9-5748dff7e697/artwork.jpg/80x80bb.webp",
+        "appleID": "mascoti-di-uro/1656012097"
+    },
+    {
+        "ranking": "54",
+        "title": "Bailando Kizomba",
+        "artist": "Coréon Dú",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/77/ee/50/77ee509a-1531-eb17-124a-02b0846de022/5054227039942_1.jpg/80x80bb.webp",
+        "appleID": "bailando-kizomba/915486328"
+    },
+    {
+        "ranking": "55",
+        "title": "Lemonade",
+        "artist": "Gucci Mane",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e3/c1/ae/e3c1ae06-9e3c-5e0f-46b3-e01d9229d32f/093624974154.jpg/80x80bb.webp",
+        "appleID": "lemonade/342397538"
+    },
+    {
+        "ranking": "56",
+        "title": "Vou Te Usar",
+        "artist": "Adi Cudz",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/91/ee/ad91eeeb-ca29-1d90-3f92-245f004f41c5/888831993216.jpg/80x80bb.webp",
+        "appleID": "vou-te-usar/930274946"
+    },
+    {
+        "ranking": "57",
+        "title": "Supernova",
+        "artist": "Snoh Aalegra",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/80x80bb.webp",
+        "appleID": "supernova/6819862111"
+    },
+    {
+        "ranking": "58",
+        "title": "Nothing Compares",
+        "artist": "Snoh Aalegra",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/80x80bb.webp",
+        "appleID": "nothing-compares/6819862110"
+    },
+    {
+        "ranking": "59",
+        "title": "C'est DIEU",
+        "artist": "Ks Bloom",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/4a/15/9b4a1527-bf05-d17b-3e41-74bab06e8bb0/5057272766986_cover.jpg/80x80bb.webp",
+        "appleID": "cest-dieu/1695189877"
+    },
+    {
+        "ranking": "60",
+        "title": "Back Up",
+        "artist": "Sagatala officiel",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/c0/0e/76c00ecb-1ff2-6c18-4fba-ef92e7839d85/artwork.jpg/80x80bb.webp",
+        "appleID": "back-up/1782524653"
+    },
+    {
+        "ranking": "61",
+        "title": "my summer",
+        "artist": "Vailedmoon music",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/5b/b4/bd5bb4bd-dc77-5fc3-15c8-0e1abecd7dda/888193822933.png/80x80bb.webp",
+        "appleID": "my-summer/6817240012"
+    },
+    {
+        "ranking": "62",
+        "title": "Domingo",
+        "artist": "CHITO KHARAM",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/fb/c7/85fbc76a-c861-fcfd-b665-7a1c7b69bf56/artwork.jpg/80x80bb.webp",
+        "appleID": "domingo/1832324106"
+    },
+    {
+        "ranking": "63",
+        "title": "Poupiye (feat. Koffi Olomidé)",
+        "artist": "Cindy le Cœur",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/71/66/d77166a1-bf89-08e6-3c94-d3c93f5e3f53/199538315295.jpg/80x80bb.webp",
+        "appleID": "poupiye-feat-koffi-olomid%C3%A9/1827440797"
+    },
+    {
+        "ranking": "64",
+        "title": "Linda demais (Verão)",
+        "artist": "Edgar Domingos",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ed/ab/7b/edab7ba1-a808-6db3-fb07-497c0dbaa24d/197342462587_cover.jpg/80x80bb.webp",
+        "appleID": "linda-demais-ver%C3%A3o/1723917475"
+    },
+    {
+        "ranking": "65",
+        "title": "Currency",
+        "artist": "Skepta",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/27/d2/a027d2e6-89d3-4256-7961-03ff3ae50529/196874785195.jpg/80x80bb.webp",
+        "appleID": "currency/6817875041"
+    },
+    {
+        "ranking": "66",
+        "title": "Lisa Cherry",
+        "artist": "Tabanka Djaz",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/1b/db/b91bdbd8-9377-7cce-8b0e-5cdfd403c651/859789745097_cover.jpg/80x80bb.webp",
+        "appleID": "lisa-cherry/1756796764"
+    },
+    {
+        "ranking": "67",
+        "title": "Just a Lil Bit",
+        "artist": "50 Cent",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8d/f8/9e/8df89e37-d1b7-9395-ca42-f83d18af8791/06UMGIM13448.rgb.jpg/80x80bb.webp",
+        "appleID": "just-a-lil-bit/1440767969"
+    },
+    {
+        "ranking": "68",
+        "title": "Bom Censo",
+        "artist": "Patcheco de Gumbé",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/30/f9/66/30f966d9-ae97-6b42-0792-65e4d7c4e1c6/888831864424.jpg/80x80bb.webp",
+        "appleID": "bom-censo/962810165"
+    },
+    {
+        "ranking": "69",
+        "title": "Rezervan",
+        "artist": "Suzanna Lubrano",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/84/2c/c7842c0a-a3d5-8d51-be49-8c1ce7977359/cover.jpg/80x80bb.webp",
+        "appleID": "rezervan/1807283225"
+    },
+    {
+        "ranking": "70",
+        "title": "Si Brilho",
+        "artist": "UAINE",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/52/fb/2952fb1d-4c55-d2ba-817c-c7e745e6b765/5064022870947_cover.jpg/80x80bb.webp",
+        "appleID": "si-brilho/6805427645"
+    },
+    {
+        "ranking": "71",
+        "title": "Amapiano",
+        "artist": "Asake",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cc/23/83/cc2383d9-eecc-f974-5f5b-d445c583acdb/197342233958_cover.jpg/80x80bb.webp",
+        "appleID": "amapiano/1688641993"
+    },
+    {
+        "ranking": "72",
+        "title": "Solidão",
+        "artist": "Domingos Mustasse",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/25/2c/60/252c6021-f58e-6a81-4880-bba5cf4cb39e/889176212352.jpg/80x80bb.webp",
+        "appleID": "solid%C3%A3o/944606741"
+    },
+    {
+        "ranking": "73",
+        "title": "Já Não Sou Criança",
+        "artist": "Pérola",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5e/62/48/5e6248b5-0a9c-3ab8-28cf-3288c6fe2a97/886445355857.jpg/80x80bb.webp",
+        "appleID": "j%C3%A1-n%C3%A3o-sou-crian%C3%A7a/1012363099"
+    },
+    {
+        "ranking": "74",
+        "title": "Gudi",
+        "artist": "VJ",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/9d/b1/3d9db147-3cfb-67a8-0ae3-3abd30f0eff7/cover.jpg/80x80bb.webp",
+        "appleID": "gudi/1864225859"
+    },
+    {
+        "ranking": "75",
+        "title": "Mutshiribara",
+        "artist": "Koffi Olomidé",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/26/44/e2/2644e2ff-d976-34eb-f25d-1002f87cffe5/cover.jpg/80x80bb.webp",
+        "appleID": "mutshiribara/1003725352"
+    },
+    {
+        "ranking": "76",
+        "title": "Sociedadi Di Kinancois",
+        "artist": "Tabanka Djaz",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/ab/69/52ab69a2-654d-ada0-0586-6ae604c074a8/859736661234_cover.jpg/80x80bb.webp",
+        "appleID": "sociedadi-di-kinancois/1752011989"
+    },
+    {
+        "ranking": "77",
+        "title": "Into It",
+        "artist": "Chase Atlantic",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d1/36/7e/d1367ea2-40e5-c689-5241-290f1b0daaf9/093624914174.jpg/80x80bb.webp",
+        "appleID": "into-it/1290755952"
+    },
+    {
+        "ranking": "78",
+        "title": "Moça Louca",
+        "artist": "Yudi Fox",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/18/c8/8c/18c88ccf-9f58-d777-9bf0-a1181b9f7fb9/192562789230.jpg/80x80bb.webp",
+        "appleID": "mo%C3%A7a-louca/1413881041"
+    },
+    {
+        "ranking": "79",
+        "title": "GOD DID (feat. Rick Ross, Lil Wayne, JAŸ-Z, John Legend & Fridayy)",
+        "artist": "DJ Khaled",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7b/6c/7d/7b6c7d04-86f6-a62a-26d1-66d293125982/196589286376.jpg/80x80bb.webp",
+        "appleID": "god-did-feat-rick-ross-lil-wayne-ja%C3%BF-z-john-legend-fridayy/1641090156"
+    },
+    {
+        "ranking": "80",
+        "title": "Prometo (Bónus Track)",
+        "artist": "Rui Orlando",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/03/ef/e9/03efe9f2-3add-0860-e642-3c422f711b5b/886448221340.jpg/80x80bb.webp",
+        "appleID": "prometo-b%C3%B3nus-track/1496954702"
+    },
+    {
+        "ranking": "81",
+        "title": "Ala Familia Na Bo Conta",
+        "artist": "Justino Delgado",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/d5/40/16/d54016a8-e3d3-15ae-f4d5-3da8c6a204cc/mzm.wicmqiwu.jpg/80x80bb.webp",
+        "appleID": "ala-familia-na-bo-conta/1054708256"
+    },
+    {
+        "ranking": "82",
+        "title": "A Flyé",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/17/a5/67/17a567d4-0f1b-7095-442e-16556f2191e9/190295532628.jpg/80x80bb.webp",
+        "appleID": "a-fly%C3%A9/1438438246"
+    },
+    {
+        "ranking": "83",
+        "title": "1h55",
+        "artist": "Tiakola",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/aa/fa/97aafa92-339c-685f-4750-eae886de5c04/5021732479280.jpg/80x80bb.webp",
+        "appleID": "1h55/1766323801"
+    },
+    {
+        "ranking": "84",
+        "title": "Why I Love You",
+        "artist": "MAJOR.",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b5/74/bd/b574bd8e-36bb-d298-8bc7-a530874d2217/dj.aygssvpu.jpg/80x80bb.webp",
+        "appleID": "why-i-love-you/1112632957"
+    },
+    {
+        "ranking": "85",
+        "title": "Hey Daddy (Daddy's Home) [feat. Plies]",
+        "artist": "USHER",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/54/a6/1854a647-bf8f-ae81-d5bd-302f893970cf/mzi.jsrvapjm.jpg/80x80bb.webp",
+        "appleID": "hey-daddy-daddys-home-feat-plies/344673600"
+    },
+    {
+        "ranking": "86",
+        "title": "Doc Jeff",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ce/1b/91/ce1b917e-ca4a-b8bc-d56d-9bdcb4db0d21/5054197450891.jpg/80x80bb.webp",
+        "appleID": "doc-jeff/1657243299"
+    },
+    {
+        "ranking": "87",
+        "title": "VITAMINA",
+        "artist": "Jombriel",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/35/a5/1635a550-01d5-ce4f-5a6c-1f36275723e9/5021732721099.jpg/80x80bb.webp",
+        "appleID": "vitamina/1797187190"
+    },
+    {
+        "ranking": "88",
+        "title": "Meu Vicio",
+        "artist": "Telma Lee",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/91/ee/ad91eeeb-ca29-1d90-3f92-245f004f41c5/888831993216.jpg/80x80bb.webp",
+        "appleID": "meu-vicio/930274908"
+    },
+    {
+        "ranking": "89",
+        "title": "Hey Sexy Lady",
+        "artist": "Brian",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/71/29/e3/mzi.uarcmmym.jpg/80x80bb.webp",
+        "appleID": "hey-sexy-lady/316737262"
+    },
+    {
+        "ranking": "90",
+        "title": "Mo perso",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "mo-perso/6778005423"
+    },
+    {
+        "ranking": "91",
+        "title": "Solitaire",
+        "artist": "Fally Ipupa",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/01/0a/dc010ae3-0116-99a0-e6bf-45e36db9988e/1200214313500.jpg/80x80bb.webp",
+        "appleID": "solitaire/6778005424"
+    },
+    {
+        "ranking": "92",
+        "title": "Badjuda Di 15 Anos",
+        "artist": "Rui Sangara",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/8b/6f/ec/8b6fec04-9e75-54a4-b0f3-45cd088e7ece/888831268260.jpg/80x80bb.webp",
+        "appleID": "badjuda-di-15-anos/907791470"
+    },
+    {
+        "ranking": "93",
+        "title": "SOYONS FOUS",
+        "artist": "CfBeats",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/01/f7/2a01f716-1866-cb37-fdc3-5907629ed6e0/cover.jpg/80x80bb.webp",
+        "appleID": "soyons-fous/6838807781"
+    },
+    {
+        "ranking": "94",
+        "title": "Adoço",
+        "artist": "Edgar Domingos",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b2/8b/f3/b28bf3b2-e20c-3654-e84d-dff82e157dc6/886448472414_cover.jpg/80x80bb.webp",
+        "appleID": "ado%C3%A7o/1721997044"
+    },
+    {
+        "ranking": "95",
+        "title": "Água Fria",
+        "artist": "Plutónio",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/4a/bb/c34abba0-7871-267d-b584-9375510945eb/196874900376.jpg/80x80bb.webp",
+        "appleID": "%C3%A1gua-fria/6823691685"
+    },
+    {
+        "ranking": "96",
+        "title": "Púbis Disfunda",
+        "artist": "Justino Delgado",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/d5/40/16/d54016a8-e3d3-15ae-f4d5-3da8c6a204cc/mzm.wicmqiwu.jpg/80x80bb.webp",
+        "appleID": "p%C3%BAbis-disfunda/1054708263"
+    },
+    {
+        "ranking": "97",
+        "title": "Sold Out",
+        "artist": "Sagatala officiel",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/56/c9/cf56c9a7-d9f8-c4d4-57f1-f5ddc2a48a2c/artwork.jpg/80x80bb.webp",
+        "appleID": "sold-out/6764505759"
+    },
+    {
+        "ranking": "98",
+        "title": "Mãe Grande",
+        "artist": "Anderson Mário",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5c/14/9a/5c149ab3-0594-03f2-75a4-5399d1517b41/196626019707.jpg/80x80bb.webp",
+        "appleID": "m%C3%A3e-grande/1597980212"
+    },
+    {
+        "ranking": "99",
+        "title": "Berce-moi (MBambou Remix)",
+        "artist": "Sekouba Bambino",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/92/be/f192be63-ac1b-5ded-bb8c-03499998670c/3663729048974_cover.jpg/80x80bb.webp",
+        "appleID": "berce-moi-mbambou-remix/1352242901"
+    },
+    {
+        "ranking": "100",
+        "title": "Tau Tau Ou Chapada (Nenhum Deles É Solução)",
+        "artist": "Justino Delgado",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/d5/40/16/d54016a8-e3d3-15ae-f4d5-3da8c6a204cc/mzm.wicmqiwu.jpg/80x80bb.webp",
+        "appleID": "tau-tau-ou-chapada-nenhum-deles-%C3%A9-solu%C3%A7%C3%A3o/1054708261"
+    }
+]
